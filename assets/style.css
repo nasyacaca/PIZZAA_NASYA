@@ -1,0 +1,40 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+#container-form-order-pizza {
+  width: 50vw;
+  margin: 15px auto;
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px solid black;
+}
+
+.title-form-box > .title-form {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.description-form > .description-text {
+  text-align: center;
+  margin-bottom: 12px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.form-box {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+p {
+  font-weight: 600;
+}
+
+#pizza-crust-field,
+#toppings-field,
+#quantity-field,
